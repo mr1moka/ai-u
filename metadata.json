@@ -1,0 +1,8 @@
+{
+  "name": "AI WEB",
+  "description": "The leading platform for web development, automotive engineering, and strategic analysis. Vision of the future.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
